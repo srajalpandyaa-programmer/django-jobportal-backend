@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Job Listings</title>
+</head>
+<body>
+  <h2>Available Jobs</h2>
+  <ul>
+    {% for job in jobs %}
+      <li>
+        <a href="{% url 'job_detail' job.id %}">{{ job.title }}</a> - {{ job.location }}
+      </li>
+    {% endfor %}
+  </ul>
+</body>
+</html>

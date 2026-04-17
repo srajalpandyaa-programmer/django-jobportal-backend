@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>My Applications</title>
+</head>
+<body>
+  <h2>My Applications</h2>
+  <ul>
+    {% for app in applications %}
+      <li>{{ app.job.title }} - Status: {{ app.status }}</li>
+    {% endfor %}
+  </ul>
+</body>
+</html>
